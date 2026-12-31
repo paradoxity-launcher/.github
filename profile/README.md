@@ -20,6 +20,9 @@
 - **It keeps what is yours.** Saves go to the cloud locked, and the key stays with you. No chat, and other players never see your address.
 - **It starts nothing foreign.** Every game was looked through and signed before players get it.
 
+The cloud and playing together begin when our server opens. Everything else works without it.
+
+
 <p align="center">
   <a href="https://github.com/paradoxity-launcher/launcher"><img src="https://raw.githubusercontent.com/paradoxity-launcher/.github/main/art/to-launcher.svg" alt="launcher: the app itself, open source. Kotlin, C++ and Rust" width="404"></a>
   <a href="https://github.com/paradoxity-launcher/updates"><img src="https://raw.githubusercontent.com/paradoxity-launcher/.github/main/art/to-updates.svg" alt="updates: the download page, and the signed list of what is new" width="404"></a>
