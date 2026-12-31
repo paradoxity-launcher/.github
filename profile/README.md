@@ -11,16 +11,12 @@
   <a href="https://github.com/paradoxity-launcher/launcher/discussions"><img src="https://raw.githubusercontent.com/paradoxity-launcher/.github/main/art/ask.svg" alt="Ask us" height="46"></a>
 </p>
 
-<p align="center"><sub>The first version is on its way. It will be on the download page the moment it is out.</sub></p>
-
 <p align="center"><img src="https://raw.githubusercontent.com/paradoxity-launcher/launcher/main/art/home.png" alt="The launcher, dressed as the game in front" width="820"></p>
 
 - **It wears the game.** Background, letters, buttons, sounds and music of the one in front. Push to the side for the next one.
 - **It takes your own copy.** There is no game data here. Your disc, or your own copy on a PC, becomes the game on your device.
 - **It keeps what is yours.** Saves go to the cloud locked, and the key stays with you. No chat, and other players never see your address.
 - **It starts nothing foreign.** Every game was looked through and signed before players get it.
-
-The cloud and playing together begin when our server opens. Everything else works without it.
 
 
 <p align="center">
